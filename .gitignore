@@ -1,0 +1,9 @@
+.lake/
+__pycache__/
+*.olean
+*.ilean
+/imports.txt
+/excluded.tsv
+/module-decls.tsv
+/project-edges.tsv
+/HC_RRG.*.txt

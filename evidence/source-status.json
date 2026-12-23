@@ -1,0 +1,8 @@
+{
+  "exit": 0,
+  "root_closure_replay": true,
+  "artifact_count": 2608,
+  "zip_sha256": "beaea4ff81155b312173232fa7e94b89014f728134dc7302faa34288d85ff750",
+  "origin": "in-place continuation of separate clean-started source or ZIP build",
+  "external_project_objects_copied": false
+}

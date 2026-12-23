@@ -1,0 +1,39 @@
+name = "hc_rrg"
+version = "0.1.0"
+defaultTargets = ["Transition", "HC_RRGCore", "HC_RRGLocality2b", "HC_RRGHeatBathFacts", "HC_RRGFiniteTransport", "HC_RRGSlowDeterministic2", "HC_RRGEventTransport", "HC_RRGSlowMain", "HC_RRGSemanticCoherence"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "c44e0c8ee63ca166450922a373c7409c5d26b00b"
+
+[[lean_lib]]
+name = "P8Hardcore"
+
+[[lean_lib]]
+name = "Transition"
+
+
+[[lean_lib]]
+name = "HC_RRGCore"
+
+[[lean_lib]]
+name = "HC_RRGLocality2b"
+
+[[lean_lib]]
+name = "HC_RRGHeatBathFacts"
+
+[[lean_lib]]
+name = "HC_RRGFiniteTransport"
+
+[[lean_lib]]
+name = "HC_RRGSlowDeterministic2"
+
+[[lean_lib]]
+name = "HC_RRGEventTransport"
+
+[[lean_lib]]
+name = "HC_RRGSlowMain"
+
+[[lean_lib]]
+name = "HC_RRGSemanticCoherence"
