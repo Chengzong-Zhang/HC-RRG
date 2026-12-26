@@ -1,6 +1,6 @@
 name = "hc_rrg"
 version = "0.1.0"
-defaultTargets = ["Transition", "HC_RRGCore", "HC_RRGLocality2b", "HC_RRGHeatBathFacts", "HC_RRGFiniteTransport", "HC_RRGSlowDeterministic2", "HC_RRGEventTransport", "HC_RRGSlowMain", "HC_RRGSemanticCoherence"]
+defaultTargets = ["HC_RRGHexagon"]
 
 [[require]]
 name = "mathlib"
@@ -37,3 +37,147 @@ name = "HC_RRGSlowMain"
 
 [[lean_lib]]
 name = "HC_RRGSemanticCoherence"
+
+[[lean_lib]]
+name = "HC_RRGAddendum"
+
+[[lean_lib]]
+name = "HC_RRGBarrierCompact"
+
+[[lean_lib]]
+name = "HC_RRGBoundaryClaim"
+
+[[lean_lib]]
+name = "HC_RRGCoarseRigidity"
+
+[[lean_lib]]
+name = "HC_RRGCriticalBand"
+
+[[lean_lib]]
+name = "HC_RRGEmptyLayer"
+
+[[lean_lib]]
+name = "HC_RRGEnvironmentCoercivity"
+
+[[lean_lib]]
+name = "HC_RRGFastSmoothing"
+
+[[lean_lib]]
+name = "HC_RRGFieldEstimates"
+
+[[lean_lib]]
+name = "HC_RRGFineStrip"
+
+[[lean_lib]]
+name = "HC_RRGForestComponent"
+
+[[lean_lib]]
+name = "HC_RRGForestDeathEnergy"
+
+[[lean_lib]]
+name = "HC_RRGForestInduction"
+
+[[lean_lib]]
+name = "HC_RRGForestMain"
+
+[[lean_lib]]
+name = "HC_RRGForestMeanSquare"
+
+[[lean_lib]]
+name = "HC_RRGForestPaperRoot"
+
+[[lean_lib]]
+name = "HC_RRGForestPinnedLaw"
+
+[[lean_lib]]
+name = "HC_RRGForestSiteEnergy"
+
+[[lean_lib]]
+name = "HC_RRGForestSiteLift"
+
+[[lean_lib]]
+name = "HC_RRGForestSiteMask"
+
+[[lean_lib]]
+name = "HC_RRGForestSiteMoments"
+
+[[lean_lib]]
+name = "HC_RRGForestSiteTree"
+
+[[lean_lib]]
+name = "HC_RRGForestSplitDeathForm"
+
+[[lean_lib]]
+name = "HC_RRGForestSplitErase"
+
+[[lean_lib]]
+name = "HC_RRGForestSplitJensen"
+
+[[lean_lib]]
+name = "HC_RRGForestSplitPoincare"
+
+[[lean_lib]]
+name = "HC_RRGForestSplitVariance"
+
+[[lean_lib]]
+name = "HC_RRGGradientLimit"
+
+[[lean_lib]]
+name = "HC_RRGGraphEstimates"
+
+[[lean_lib]]
+name = "HC_RRGHexagon"
+
+[[lean_lib]]
+name = "HC_RRGInsertionCompact"
+
+[[lean_lib]]
+name = "HC_RRGInsertionCount"
+
+[[lean_lib]]
+name = "HC_RRGInsertionFiber"
+
+[[lean_lib]]
+name = "HC_RRGInsertionMesh"
+
+[[lean_lib]]
+name = "HC_RRGLayerWeight"
+
+[[lean_lib]]
+name = "HC_RRGLocalGraph"
+
+[[lean_lib]]
+name = "HC_RRGLocalMoment"
+
+[[lean_lib]]
+name = "HC_RRGMarkedClaim"
+
+[[lean_lib]]
+name = "HC_RRGRefinedRigidity"
+
+[[lean_lib]]
+name = "HC_RRGResponseEnvelope"
+
+[[lean_lib]]
+name = "HC_RRGResponseForms"
+
+[[lean_lib]]
+name = "HC_RRGResponseLimit"
+
+[[lean_lib]]
+name = "HC_RRGResponseNetwork"
+
+[[lean_lib]]
+name = "HC_RRGResponseSpectrum"
+
+[[lean_lib]]
+name = "HC_RRGReversibleResponse"
+
+[[lean_lib]]
+name = "HC_RRGShortLayers3"
+
+[[lean_lib]]
+name = "HC_RRGSingleInsertion"
+
+[[lean_lib]]
+name = "HC_RRGTurning"

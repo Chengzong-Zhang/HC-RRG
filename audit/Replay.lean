@@ -179,7 +179,38 @@ open Lean
 def roots : Array (Name × Name) := #[
   (`HC_RRG.fixedActivities, `HC_RRG.FixedActivities),
   (`HC_RRG.rapidMixing, `HC_RRG.RapidMixing),
-  (`HC_RRG.slowMixing, `HC_RRG.SlowMixing)
+  (`HC_RRG.slowMixing, `HC_RRG.SlowMixing),
+  (`HC_RRG.twoAnchors, `HC_RRG.TwoAnchors),
+  (`HC_RRG.layerWeights, `HC_RRG.LayerWeights),
+  (`HC_RRG.relaxedExit, `HC_RRG.RelaxedExit),
+  (`HC_RRG.Insertion.singleInsertion, Name.anonymous),
+  (`HC_RRG.turningPoint, Name.anonymous),
+  (`HC_RRG.shortLayers, `HC_RRG.ShortLayers),
+  (`HC_RRG.fineStrip, Name.anonymous),
+  (`HC_RRG.profileConstraint, Name.anonymous),
+  (`HC_RRG.coarseRigidity, Name.anonymous),
+  (`HC_RRG.densePair, `HC_RRG.DensePair),
+  (`HC_RRG.weightedVacancies, `HC_RRG.WeightedVacancies),
+  (`HC_RRG.refinedRigidity, Name.anonymous),
+  (`HC_RRG.criticalHit, Name.anonymous),
+  (`HC_RRG.sparseSupport, Name.anonymous),
+  (`HC_RRG.localGraphBounds, Name.anonymous),
+  (`HC_RRG.localSparsePartition, Name.anonymous),
+  (`HC_RRG.insertionCompactness, Name.anonymous),
+  (`HC_RRG.emptyLayerTrace, Name.anonymous),
+  (`HC_RRG.environmentCoercivity, `HC_RRG.EnvironmentCoercivity),
+  (`HC_RRG.finiteGraphCoercivity, Name.anonymous),
+  (`HC_RRG.eulerRegularity, Name.anonymous),
+  (`HC_RRG.smoothing, Name.anonymous),
+  (`HC_RRG.boundaryClaim, Name.anonymous),
+  (`HC_RRG.localSecondMoment, Name.anonymous),
+  (`HC_RRG.markedClaim, Name.anonymous),
+  (`HC_RRG.Response.reversibleFormsResponse, Name.anonymous),
+  (`HC_RRG.gradientLimitExclusion, Name.anonymous),
+  (`HC_RRG.barrierBounds, `HC_RRG.BarrierBounds),
+  (`HC_RRG.compactIntervals, `HC_RRG.CompactIntervals),
+  (`HC_RRG.criticalOccupancyBand, `HC_RRG.CriticalOccupancyBand),
+  (`Transition.Local.finite_forest_gap_with_feasible_pinning, Name.anonymous),
 ]
 
 abbrev DB := Std.HashMap Name ConstantInfo
@@ -223,7 +254,7 @@ def main : IO Unit := do
   let some runID ← IO.getEnv "P8_RUN_ID" | throw <| IO.userError "Missing run ID"
   IO.println s!"RUN {runID}"
   initSearchPath (← findSysroot)
-  let env ← importModules #[{module := `Transition}, {module := `HC_RRGCore}, {module := `HC_RRGLocality2b}, {module := `HC_RRGHeatBathFacts}, {module := `HC_RRGFiniteTransport}, {module := `HC_RRGSlowDeterministic2}, {module := `HC_RRGEventTransport}, {module := `HC_RRGSlowMain}, {module := `HC_RRGSemanticCoherence}] {} 0
+  let env ← importModules #[{module := `Transition}, {module := `HC_RRGHexagon}] {} 0
   let mut project : DB := {}
   let expected := ((← IO.FS.readFile "modules.txt").trim.splitOn "\n").toArray
   let mut actual : Array String := #[]
@@ -261,19 +292,20 @@ def main : IO Unit := do
   IO.FS.writeFile "project-edges.tsv" edges
   for (root,target) in roots do
     let some (.thmInfo t) := project[root]? | throw <| IO.userError s!"Missing theorem {root}"
-    let some goal := env.checked.get.find? target | throw <| IO.userError s!"Missing target {target}"
-    unless t.levelParams.length == goal.levelParams.length &&
-        t.type == mkConst target (t.levelParams.map Level.param) do
-      throw <| IO.userError s!"Wrong type or extra parameters {root}, expected {target}"
+    unless target == Name.anonymous do
+      let some goal := env.checked.get.find? target | throw <| IO.userError s!"Missing target {target}"
+      unless t.levelParams.length == goal.levelParams.length &&
+          t.type == mkConst target (t.levelParams.map Level.param) do
+        throw <| IO.userError s!"Wrong type or extra parameters {root}, expected {target}"
     let ds ← closure env #[root]
     let mut names := #[]
     let mut axioms := #[]
     for (n, ci) in ds do
       if project.contains n then names := names.push n.toString
       if let .axiomInfo _ := ci then axioms := axioms.push n
-    IO.println s!"{root} : {t.type.constName!} total={ds.size} project={names.size} axioms={axioms}"
+    IO.println s!"{root} : {target} total={ds.size} project={names.size} axioms={axioms}"
     IO.FS.writeFile (root.toString ++ ".txt") (String.intercalate "\n" (names.qsort (· < ·)).toList)
-  -- Replay the complete transitive closure of the three revised main roots
+  -- Replay the complete transitive closure of the 34 Hexagon roots
   -- and semantic coherence lemmas, including private/generated dependencies.
   let all ← closure env (roots.map Prod.fst ++ #[`HC_RRG.heat_tv_coherence, `HC_RRG.heat_rayleigh_coherence, `HC_RRG.hitting_time_coherence])
   let mut axs := #[]

@@ -1,0 +1,69 @@
+RUN hexagon-374441376686eea0
+modules=1352 project=12798 thmEntries=9689 outsidePrefixes=309 excluded=2472
+HC_RRG.fixedActivities : HC_RRG.FixedActivities total=54894 project=8318 axioms=#[Classical.choice, propext, Quot.sound]
+HC_RRG.rapidMixing : HC_RRG.RapidMixing total=54903 project=8327 axioms=#[Classical.choice, propext, Quot.sound]
+HC_RRG.slowMixing : HC_RRG.SlowMixing total=54938 project=8362 axioms=#[Classical.choice, propext, Quot.sound]
+HC_RRG.twoAnchors : HC_RRG.TwoAnchors total=18888 project=607 axioms=#[propext, Classical.choice, Quot.sound]
+HC_RRG.layerWeights : HC_RRG.LayerWeights total=27324 project=904 axioms=#[propext, Classical.choice, Quot.sound]
+HC_RRG.relaxedExit : HC_RRG.RelaxedExit total=11733 project=111 axioms=#[Classical.choice, propext, Quot.sound]
+HC_RRG.Insertion.singleInsertion : [anonymous] total=27277 project=862 axioms=#[propext, Classical.choice, Quot.sound]
+HC_RRG.turningPoint : [anonymous] total=23841 project=87 axioms=#[propext, Classical.choice, Quot.sound]
+HC_RRG.shortLayers : HC_RRG.ShortLayers total=27975 project=1273 axioms=#[propext, Classical.choice, Quot.sound]
+HC_RRG.fineStrip : [anonymous] total=28438 project=1684 axioms=#[propext, Classical.choice, Quot.sound]
+HC_RRG.profileConstraint : [anonymous] total=33609 project=1646 axioms=#[propext, Classical.choice, Quot.sound]
+HC_RRG.coarseRigidity : [anonymous] total=33609 project=1646 axioms=#[propext, Classical.choice, Quot.sound]
+HC_RRG.densePair : HC_RRG.DensePair total=18499 project=411 axioms=#[propext, Classical.choice, Quot.sound]
+HC_RRG.weightedVacancies : HC_RRG.WeightedVacancies total=21296 project=750 axioms=#[propext, Classical.choice, Quot.sound]
+HC_RRG.refinedRigidity : [anonymous] total=34063 project=2068 axioms=#[propext, Classical.choice, Quot.sound]
+HC_RRG.criticalHit : [anonymous] total=21249 project=694 axioms=#[propext, Classical.choice, Quot.sound]
+HC_RRG.sparseSupport : [anonymous] total=28047 project=937 axioms=#[propext, Classical.choice, Quot.sound]
+HC_RRG.localGraphBounds : [anonymous] total=27209 project=539 axioms=#[propext, Classical.choice, Quot.sound]
+HC_RRG.localSparsePartition : [anonymous] total=12908 project=149 axioms=#[propext, Classical.choice, Quot.sound]
+HC_RRG.insertionCompactness : [anonymous] total=45203 project=4743 axioms=#[propext, Classical.choice, Quot.sound]
+HC_RRG.emptyLayerTrace : [anonymous] total=33594 project=847 axioms=#[propext, Classical.choice, Quot.sound]
+HC_RRG.environmentCoercivity : HC_RRG.EnvironmentCoercivity total=38894 project=1885 axioms=#[propext, Classical.choice, Quot.sound]
+HC_RRG.finiteGraphCoercivity : [anonymous] total=44299 project=4891 axioms=#[propext, Classical.choice, Quot.sound]
+HC_RRG.eulerRegularity : [anonymous] total=15238 project=205 axioms=#[propext, Classical.choice, Quot.sound]
+HC_RRG.smoothing : [anonymous] total=27810 project=1012 axioms=#[propext, Classical.choice, Quot.sound]
+HC_RRG.boundaryClaim : [anonymous] total=27758 project=970 axioms=#[propext, Classical.choice, Quot.sound]
+HC_RRG.localSecondMoment : [anonymous] total=28426 project=1414 axioms=#[propext, Classical.choice, Quot.sound]
+HC_RRG.markedClaim : [anonymous] total=27910 project=1097 axioms=#[propext, Classical.choice, Quot.sound]
+HC_RRG.Response.reversibleFormsResponse : [anonymous] total=37222 project=57 axioms=#[propext, Classical.choice, Quot.sound]
+HC_RRG.gradientLimitExclusion : [anonymous] total=47058 project=4641 axioms=#[propext, Classical.choice, Quot.sound]
+HC_RRG.barrierBounds : HC_RRG.BarrierBounds total=54913 project=8337 axioms=#[Classical.choice, propext, Quot.sound]
+HC_RRG.compactIntervals : HC_RRG.CompactIntervals total=54898 project=8322 axioms=#[Classical.choice, propext, Quot.sound]
+HC_RRG.criticalOccupancyBand : HC_RRG.CriticalOccupancyBand total=30186 project=1047 axioms=#[propext, Classical.choice, Quot.sound]
+Transition.Local.finite_forest_gap_with_feasible_pinning : [anonymous] total=18893 project=391 axioms=#[propext, Classical.choice, Quot.sound]
+all reachable=57919 axioms=#[Classical.choice, propext, Quot.sound]
+REPLAYING 2 declarations, trust=0
+PASS checked membership of 2 declarations
+REPLAYING 57912 declarations, trust=0
+KERNEL_PROGRESS 2048
+KERNEL_PROGRESS 4096
+KERNEL_PROGRESS 6144
+KERNEL_PROGRESS 8192
+KERNEL_PROGRESS 10240
+KERNEL_PROGRESS 12288
+KERNEL_PROGRESS 14336
+KERNEL_PROGRESS 16384
+KERNEL_PROGRESS 18432
+KERNEL_PROGRESS 20480
+KERNEL_PROGRESS 22528
+KERNEL_PROGRESS 24576
+KERNEL_PROGRESS 26624
+KERNEL_PROGRESS 28672
+KERNEL_PROGRESS 30720
+KERNEL_PROGRESS 32768
+KERNEL_PROGRESS 34816
+KERNEL_PROGRESS 36864
+KERNEL_PROGRESS 38912
+KERNEL_PROGRESS 40960
+KERNEL_PROGRESS 43008
+KERNEL_PROGRESS 45056
+KERNEL_PROGRESS 47104
+KERNEL_PROGRESS 49152
+KERNEL_PROGRESS 51200
+KERNEL_PROGRESS 53248
+KERNEL_PROGRESS 55296
+PASS checked membership of 57919 declarations
+REPLAY_COMPLETE hexagon-374441376686eea0
